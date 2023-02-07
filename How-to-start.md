@@ -31,7 +31,7 @@ Class variable and class instance variables, also in the faq: [FAQ page 8](https
 A very important information from this page:
 
 
-### **Can a class definition be repeated?**
+**Can a class definition be repeated?**
 
 A class can be defined repeatedly. Each definition is added to the last definition. If a method is redefined, the former one is overridden and lost.
 
