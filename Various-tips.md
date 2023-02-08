@@ -2,4 +2,4 @@
 
 * Pretty print: `pp something`
 
-* It is possible to work on runtime Seek using the Rails console, or to run a Rake task (see documentation, [https://guides.rubyonrails.org/command_line.html] (Rails command line) , and the existing tasks in Seek, in /lib/tasks/)
+* It is possible to work on runtime Seek using the Rails console, or to run a Rake task (see documentation, [Rails command line] (https://guides.rubyonrails.org/command_line.html) , and the existing tasks in Seek, in /lib/tasks/)
